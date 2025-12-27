@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <!-- Vibrant Gold Gradient for the Bull -->
+    <linearGradient id="icon-gold" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" /> <!-- Amber 500 -->
+      <stop offset="100%" stop-color="#CA8A04" /> <!-- Yellow 600 -->
+    </linearGradient>
+
+    <!-- Bright Silver/White for the Overlay/Arrow -->
+    <linearGradient id="icon-silver" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <filter id="soft-depth" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="black" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Dark container (App Icon Shape) -->
+  <rect x="0" y="0" width="40" height="40" rx="10" fill="#0F172A" />
+  
+  <g transform="translate(6, 6) scale(0.7)">
+      <!-- Background Arrow Silhouette (Subtle) -->
+      <path d="M20 0 L40 20 H30 V40 H10 V20 H0 L20 0 Z" fill="#1E293B" opacity="0.5" />
+
+      <!-- The Golden Bull Shape -->
+      <!-- Modeled as a stout, rising bull silhouette -->
+      <path d="M10 25 C10 25 5 20 8 15 C11 10 15 12 18 14 C20 12 24 10 28 8 L32 10 C32 10 36 8 38 12 C40 16 35 20 30 22 C28 25 28 30 25 35 H15 C12 35 10 30 10 25 Z" 
+            fill="url(#icon-gold)" 
+            filter="url(#soft-depth)" />
+      
+      <!-- The Silver Chart Line / Arrow Overlay -->
+      <!-- Cutting across the bull to show growth -->
+      <path d="M8 28 L16 22 L22 26 L36 12" 
+            stroke="url(#icon-silver)" 
+            stroke-width="3" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" />
+            
+      <!-- Arrow Head -->
+      <path d="M30 12 H36 V18" 
+            stroke="url(#icon-silver)" 
+            stroke-width="3" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" />
+  </g>
+</svg>
